@@ -166,6 +166,7 @@ Connect Wazuh with external platforms for alerting, ticketing, threat intelligen
 - 🟡 [wazuh-opencti](https://github.com/juaromu/wazuh-opencti) - OpenCTI threat intelligence platform
 - 🟡 [wazuh-integrations](https://github.com/maikroservice/wazuh-integrations) - Collection of custom integrations
 - 🟡 [Prometheus Exporter](https://github.com/pyToshka/wazuh-prometheus-exporter) - Prometheus metrics and monitoring
+- 🟡 [eset-syslogger](https://github.com/C0ckr04chH0PE/eset-syslogger) - Debian 13 appliance (installer ISO) that receives the TLS syslog export of ESET PROTECT and ESET Cloud Office Security and hands every event to the Wazuh manager through the agent, with ESET rules for the manager
 - 🟡 [Sophos-Wazuh-SOC](https://github.com/JoernSchoenyan/Sophos-Wazuh-SOC) - Sophos firewall and endpoint integration for SOC operations
 - 🟡 [Telegram Alerting](https://github.com/bayusky/wazuh-telegram) - Telegram notification script
 - 🟡 [Custom Telegram](https://github.com/eugenehr/wazuh-custom-telegram) - Advanced Telegram alert formatting
